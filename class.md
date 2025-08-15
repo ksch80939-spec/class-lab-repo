@@ -1,6 +1,6 @@
 ## Class Information
-- Name: [Your Name Here]  
-- Certification: [Your Certification Name Here]  
+- Name: Cal Harris  
+- Certification: Full Stack Development  
 
 ## Instructions
 Please replace the placeholders with your details:
